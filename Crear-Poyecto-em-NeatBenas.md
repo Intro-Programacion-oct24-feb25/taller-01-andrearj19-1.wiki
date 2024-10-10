@@ -12,5 +12,13 @@ Los pasos para crear un proyecto en **NetBeans** en el siguiente:
 ![image](https://github.com/user-attachments/assets/b9701048-308b-47ef-9c4f-6aac45335885)
 6. Al finalizar el proceso se nos actualiza la app con el siguiente interfaz.
 ![image](https://github.com/user-attachments/assets/5520eb52-a0ea-43a2-bf98-11862c6f6abf)
+7. Ingresamos lo siguiente.
+![image](https://github.com/user-attachments/assets/2bb6dc12-e86f-4a2b-9396-0017f7713036)
+8. Damos click derecho en Java aplication y seleccionamos Run File
+![image](https://github.com/user-attachments/assets/5d33c6f5-1970-4eae-83fd-7ad6ee35db76)
+9. Y finalmente nos saldrá esto.
+![image](https://github.com/user-attachments/assets/33eef692-1fec-4a57-aeb9-f4180d1e0e37)
+
+
 
 
