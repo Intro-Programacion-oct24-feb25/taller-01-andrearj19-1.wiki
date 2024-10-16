@@ -4,6 +4,9 @@
 **1) Ingresamos a nuestro navegador y colocamos descargar Netbeans y entramos a la primera página, en mi caso seleccione el primero que sale en la sección de Installers and Packages.**
 ![image](https://github.com/user-attachments/assets/843a112c-337f-4841-b08e-8f1803ec782f)
 
+![image](https://github.com/user-attachments/assets/6d68492c-7c77-44ac-890e-31f2336880fc)
+
+
 **2) Al descargarlo y intentar abrirlo no nos dejara realizar la instalación completa porque falta instalar Java JDK, a si que procedemos a descargar JAVA JDK, seguido elegimos nuestro sistema operativo y descargamos el x64 Installer.**
 ![image](https://github.com/user-attachments/assets/1552944e-e805-4f1a-bcb3-1c1d37ad4a28)
 
