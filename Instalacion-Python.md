@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/6947b1de-251b-49fb-9fa6-0967d7c40fbb)
+
+![image](https://github.com/user-attachments/assets/945a3d85-57ac-447f-adea-a4c7e1da7463)
+
 
 **1) Buscamos Python Download y ingresamos a la página oficial y descargamos la versión que deseemos.**
 ![image](https://github.com/user-attachments/assets/bc651887-6a8a-4209-ad4a-c43a62af99a4)
